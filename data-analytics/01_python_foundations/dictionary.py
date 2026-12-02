@@ -4,7 +4,7 @@ product ={
     "quantity_sold": 25
 }
 
-#product name print
+#product name prints the price
 print(product["name"])
 print(product["price"])
 print(product["quantity_sold"])
